@@ -7,3 +7,6 @@ class Cart:
 
     def total(self):
         return sum(price for _, price in self.items)
+
+    def discount(self, percent):
+        return self.total() * (100 - percent) / 100
