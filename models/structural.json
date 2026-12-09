@@ -42,6 +42,17 @@
       "async": false,
       "decorators": [],
       "file": "src/shop/cart.py",
+      "id": "shop.cart:Cart.discount",
+      "kind": "method",
+      "params": [
+        "self",
+        "percent"
+      ]
+    },
+    {
+      "async": false,
+      "decorators": [],
+      "file": "src/shop/cart.py",
       "id": "shop.cart:Cart.total",
       "kind": "method",
       "params": [
