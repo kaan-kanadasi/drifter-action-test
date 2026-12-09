@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "owners": [
+        "181999163+kaan-kanadasi@users.noreply.github.com"
+      ],
+      "pattern": "models/ownership.json"
+    },
+    {
+      "owners": [
+        "181999163+kaan-kanadasi@users.noreply.github.com"
+      ],
+      "pattern": "README.md"
+    },
+    {
+      "owners": [
+        "181999163+kaan-kanadasi@users.noreply.github.com"
+      ],
+      "pattern": "src/shop/__init__.py"
+    },
+    {
+      "owners": [
+        "181999163+kaan-kanadasi@users.noreply.github.com"
+      ],
+      "pattern": "src/shop/cart.py"
+    }
+  ],
+  "schema_version": 1
+}

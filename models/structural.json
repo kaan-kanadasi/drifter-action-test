@@ -1,0 +1,53 @@
+{
+  "edges": [],
+  "nodes": [
+    {
+      "file": "src/shop/__init__.py",
+      "id": "shop",
+      "kind": "module"
+    },
+    {
+      "file": "src/shop/cart.py",
+      "id": "shop.cart",
+      "kind": "module"
+    },
+    {
+      "file": "src/shop/cart.py",
+      "id": "shop.cart:Cart",
+      "kind": "class"
+    },
+    {
+      "async": false,
+      "decorators": [],
+      "file": "src/shop/cart.py",
+      "id": "shop.cart:Cart.__init__",
+      "kind": "method",
+      "params": [
+        "self"
+      ]
+    },
+    {
+      "async": false,
+      "decorators": [],
+      "file": "src/shop/cart.py",
+      "id": "shop.cart:Cart.add",
+      "kind": "method",
+      "params": [
+        "self",
+        "item",
+        "price"
+      ]
+    },
+    {
+      "async": false,
+      "decorators": [],
+      "file": "src/shop/cart.py",
+      "id": "shop.cart:Cart.total",
+      "kind": "method",
+      "params": [
+        "self"
+      ]
+    }
+  ],
+  "schema_version": 1
+}

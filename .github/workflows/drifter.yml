@@ -1,0 +1,13 @@
+# checks this repository against its /models on every push and pull request, with drifter's reusable workflow
+name: drifter
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  drifter:
+    uses: MuhammadSban/DocumentationModelDrifter/.github/workflows/drifter.yml@ff00449a364ad71f2fbd8df121bd6245450f5b45
+    with:
+      advisory: false
