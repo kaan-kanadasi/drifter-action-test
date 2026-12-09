@@ -9,5 +9,3 @@ permissions:
 jobs:
   drifter:
     uses: MuhammadSban/DocumentationModelDrifter/.github/workflows/drifter.yml@ff00449a364ad71f2fbd8df121bd6245450f5b45
-    with:
-      advisory: false

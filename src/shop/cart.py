@@ -10,3 +10,6 @@ class Cart:
 
     def discount(self, percent):
         return self.total() * (100 - percent) / 100
+
+    def clear(self):
+        self.items = []
