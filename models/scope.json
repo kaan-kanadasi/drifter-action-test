@@ -4,5 +4,6 @@
   ],
   "include": [
     "**/*.py"
-  ]
+  ],
+  "volatility": 2
 }
