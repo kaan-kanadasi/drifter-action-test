@@ -8,4 +8,4 @@ permissions:
 
 jobs:
   drifter:
-    uses: MuhammadSban/DocumentationModelDrifter/.github/workflows/drifter.yml@v1.2.1
+    uses: MuhammadSban/DocumentationModelDrifter/.github/workflows/drifter.yml@v1.2.2
